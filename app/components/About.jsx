@@ -38,7 +38,7 @@ const About = ({isDarkMode}) => {
                 initial={{ opacity : 0}}
                 whileInView={{opacity : 1}}
                 transition={{duration : 0.6, delay : 0.8}} 
-                className='flex-1'>
+                className='flex items-center'>
                     <p className='py-4'>
                         I am a Full-Stack MERN Developer with 1 year of hands-on experience building scalable, responsive, and user-centric web applications. Proficient in MongoDB, Express.js, React, and Node.js. Passionate about optimization, clean code practices, and modern web tech stacks.
                     </p>
