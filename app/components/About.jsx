@@ -26,13 +26,13 @@ const About = ({isDarkMode}) => {
             whileInView={{opacity : 1}}
             transition={{duration : 0.8}} 
             className="flex w-full flex-col lg:flex-row items-center gap-20 my-20">
-                <motion.div 
+                {/* <motion.div 
                 initial={{opacity : 0, scale : 0.9}}
                 whileInView={{ opacity : 1, scale : 1}}
                 transition={{duration : 0.6 }} 
                 className='w-64 sm:w-80 rounded-3xl max-w-none'>
                     <Image className='w-full rounded-3xl' src={assets.nikul_img_big} alt='' />
-                </motion.div>
+                </motion.div> */}
 
                 <motion.div 
                 initial={{ opacity : 0}}
